@@ -1,0 +1,9 @@
+.DS_Store
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+build/
+.codex
+.cursor
+.deploy

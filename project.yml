@@ -1,0 +1,39 @@
+name: WanderOn
+options:
+  deploymentTarget:
+    iOS: 17.0
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.meolord.WanderOn
+    SWIFT_VERSION: 5.10
+targets:
+  WanderOn:
+    type: application
+    platform: iOS
+    sources:
+      - WanderOn
+    resources:
+      - WanderOn/Resources/Assets.xcassets
+    settings:
+      base:
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+    scheme:
+      testTargets:
+        - WanderOnTests
+        - WanderOnUITests
+  WanderOnTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - WanderOnTests
+    dependencies:
+      - target: WanderOn
+  WanderOnUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - WanderOnUITests
+    dependencies:
+      - target: WanderOn

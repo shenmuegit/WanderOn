@@ -1,0 +1,3 @@
+// !$*UTF8*$!
+// Placeholder generated on non-macOS environment.
+// Run `xcodegen generate` on macOS to produce a full valid project file from `project.yml`.
